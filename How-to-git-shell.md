@@ -10,7 +10,7 @@
 ## Add
 * Check change file: `git status`
 * `git add <file>` 
-* Add all file: `git add .`
+  * Add all file: `git add .`
 * `git commit -m '<text>'`
 * `git push`
 
