@@ -1,19 +1,24 @@
 # Welcome to the step by step!
 
 ## First-Time Git Setup
-`https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup`
+[Git Setup](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup)
 
 ## Clone
-`Git clone <http>`
+* `git clone https://github.com/5731074621-PT/newPlaytorium.git`
+* `git pull`
 
 ## Add
-`Git status`
-`Git add <file>`
-`Git commit -m '<text>'`
-`Git pull`
-`Git push`
+* Check change file: `git status`
+* `git add <file>` 
+* Add all file: `git add .`
+* `git commit -m '<text>'`
+* `git push`
 
 ## Create branch
-`Git branch <branchname>`
-`Git checkout <branchname>`
-`git push --set-upstream origin <branchname>`
+* `git branch <branchname>`
+* Change branch: `git checkout <branchname>`
+* `git push --set-upstream origin <branchname>`
+
+## Merge
+* `git merge <mergebranch>`
+* `git push`
