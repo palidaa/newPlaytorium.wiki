@@ -7,6 +7,13 @@
 * `git clone https://github.com/5731074621-PT/newPlaytorium.git`
 * `git pull`
 
+## Show
+* Show git command `git help`
+* Show git command syntax `git <command> -h` ex. `git add -h`
+* Show this branch's commit `git show-branch`
+  * Show all commit `git show-branch -a`
+* Show all branch `git branch -a`
+
 ## Add
 * Check change file: `git status`
 * `git add <file>` 
@@ -15,7 +22,8 @@
 * `git push`
 
 ## Create branch
-* `git branch <branchname>`
+* Show all branch `git branch -a`
+* Create branch `git branch <branchname>`
 * Change branch: `git checkout <branchname>`
 * `git push --set-upstream origin <branchname>`
 
