@@ -29,9 +29,10 @@
 
 ## Delete branch
 * Delete local branch `git branch -d <branchname>`
-* Then `git push origin :<branchname>`
+* Delete remote branch `git push origin :<branchname>`
 
 ## Merge
+* Update merge branch `git checkout <mergebranch>` `git pull`
 * change to base branch `git checkout <basebranch>`
 * `git merge <mergebranch>`
 * `git push`
