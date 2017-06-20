@@ -27,6 +27,11 @@
 * Change branch: `git checkout <branchname>`
 * `git push --set-upstream origin <branchname>`
 
+## Delete branch
+* Delete local branch `git branch -d <branchname>`
+* Then `git push origin :<branchname>`
+
 ## Merge
+* change to base branch `git checkout <basebranch>`
 * `git merge <mergebranch>`
 * `git push`
