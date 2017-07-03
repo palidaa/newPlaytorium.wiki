@@ -36,3 +36,7 @@
 * change to base branch `git checkout <basebranch>`
 * `git merge <mergebranch>`
 * `git push`
+
+## Reset
+* reset add `git reset`
+* back to head branch `git reset --hard`
