@@ -5,7 +5,10 @@
 
 ## Clone
 * `git clone https://github.com/5731074621-PT/newPlaytorium.git`
+
+## Fetch and Update
 * `git pull`
+* fetch update and merge from branch master `git pull origin master`
 
 ## Show
 * Show git command `git help`
@@ -13,6 +16,7 @@
 * Show this branch's commit `git show-branch`
   * Show all commit `git show-branch -a`
 * Show all branch `git branch -a`
+* Show the change `git diff`
 
 ## Add
 * Check change file: `git status`
@@ -36,6 +40,7 @@
 * change to base branch `git checkout <basebranch>`
 * `git merge <mergebranch>`
 * `git push`
+* fetch update and merge from master `git pull origin master`
 
 ## Reset
 * reset add `git reset`
